@@ -2,11 +2,3 @@ Flask
 pandas
 scikit-learn
 gunicorn
-
-Flask: Runs your web app structure and handles the routing for your search bar.
-
-pandas: Loads, reads, and filters your spotify_clustered_data.csv dataset.
-
-scikit-learn: Supports the machine learning dependencies needed for your dataset.
-
-gunicorn: The heavy-duty production server that Render uses to keep your app online and handle multiple users at once.
